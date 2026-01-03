@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: CounterParty Risk Assessment
+  data:
+    mongodb:
+      uri: ${MONGO_URI}
+  web:
+    cors:
+      allowed-origins: "*"
+      allowed-methods: GET,POST,PUT,DELETE,OPTIONS
+      allowed-headers: "*"
+      allow-credentials: true
+
+server:
+  port: ${PORT:3000}
+
+logging:
+  level:
+    com.walletrank: DEBUG
+    org.springframework.data.mongodb.core.MongoTemplate: DEBUG
+

@@ -1,0 +1,16 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/test-walletrank
+  web:
+    cors:
+      allowed-origins: "*"
+
+server:
+  port: 0
+
+logging:
+  level:
+    com.walletrank: INFO
+    org.springframework: WARN
+
